@@ -1,0 +1,6 @@
+*.log
+*.pcap
+*_private-config.cfg
+*_iomem
+stdout.txt
+.DS_Store
